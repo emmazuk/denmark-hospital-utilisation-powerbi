@@ -6,7 +6,7 @@ An end-to-end Power BI portfolio project analyzing hospital utilisation patterns
 ![Report Overview](images/report1_report.png)
 
 ### Report Overview
-* **Executive KPI Cards:** Displays `Total Population` (`2M` / `1,696,920` in the 2025 slice), `Hospitalised Patients` (`749K` / `749,253`), and overall `Hospitalisation Rate %` (`44.2%`).
+* **Executive KPI Cards:** Displays `Total Population` (`2M` / `1,696,920` in the 2025 slice), `Hospitalised Patients` (`749K` / `749,253`), and overall `Hospitalisation Rate %` (`44.2%`). *(Note: `Total Population` represents the summed population count across the municipalities and age cohorts included in this StatBank `SBR01` extract rather than Denmark's full national census.)*
 * **Hospital Utilisation by Sex:** Compact summary table comparing `Total Population`, `Hospitalised Patients`, and `Hospitalisation Rate %` across women (`49.1%`) and men (`39.0%`).
 * **Hospitalised Patients by Year and Sex:** Stacked bar chart tracking patient volume (`0.42M` women, `0.33M` men in 2025) across years.
 * **Hospitalisation Rate % by Age Group:** Horizontal bar chart highlighting demographic utilisation—from infants (`0 years` at `98.1%`) and seniors (`80–84 years` at `71.1%`, `85+` at `70.4%`) down to school-age children (`5–9 years` at `27.2%`).
@@ -15,7 +15,7 @@ An end-to-end Power BI portfolio project analyzing hospital utilisation patterns
 ---
 
 ## Data Preparation (Power Query)
-* **Source:** Statistics Denmark (`SBR01` — Hospital utilisation by municipality, metric, age group, and sex, 2017–2025).
+* **Source & Geographic Scope:** Statistics Denmark (`SBR01` — Hospital utilisation by municipality, metric, age group, and sex, 2017–2025), scoped to six major Danish municipalities spanning all five administrative regions: **Copenhagen, Roskilde, Odense, Esbjerg, Aarhus, and Aalborg**.
 * **Transformations:**
   * Promoted headers and cleaned raw table metadata rows.
   * Filled down hierarchical dimension labels (`Municipality`, `Metric`, `Age_Group`, `Sex`).
@@ -50,3 +50,4 @@ CALCULATE(
 
 Hospitalisation Rate % =
 DIVIDE([Hospitalised Patients], [Total Population])
+```
