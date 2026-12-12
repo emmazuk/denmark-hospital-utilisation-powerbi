@@ -1,6 +1,6 @@
 # Denmark Hospital Utilisation Analysis (2017–2025)
 
-An end-to-end Power BI portfolio project analyzing hospital utilisation patterns across Denmark using official public health data from **Statistics Denmark (StatBank table SBR01)**.
+An end-to-end Power BI portfolio project analyzing hospital utilisation patterns across six major Danish municipalities using official public health data from **Statistics Denmark (StatBank table SBR01)**.
 
 ## Dashboard Preview
 ![Report Overview](images/report1_report.png)
